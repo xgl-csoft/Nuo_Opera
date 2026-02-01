@@ -1,0 +1,565 @@
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+      恩施傩戏数字博物馆 - 中国戏剧活化石的现代传承
+    </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="None">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+    :root { --primary-color: #8B1A1A; --secondary-color: #D4AF37; --dark-color: #1A0F0F; --light-color: #F5F1E6; --accent-color: #2E8B57; --text-dark: #333333; --text-light: #FFFFFF; --shadow: 0 4px 12px rgba(0, 0, 0, 0.1); --transition: all 0.3s ease;}
+  * { margin: 0; padding: 0; box-sizing: border-box;}
+  body { line-height: 1.6; color: var(--text-dark); background-color: var(--light-color); overflow-x: hidden;}
+  h1, h2, h3, h4 { font-weight: 700; color: var(--dark-color);}
+  .container { width: 90%; max-width: 1200px; margin: 0 auto; padding: 0 20px;}
+  header { background-color: var(--dark-color); padding: 1rem 0; position: sticky; top: 0; z-index: 1000;}
+  .header-content { display: flex; justify-content: space-between; align-items: center;}
+  .logo { display: flex; align-items: center; gap: 10px;}
+  .logo i { color: var(--secondary-color); font-size: 2.2rem;}
+  .logo-text { color: var(--text-light); font-size: 1.5rem; font-weight: 700;}
+  .logo-text span { color: var(--secondary-color);}
+  nav ul { display: flex; list-style: none; gap: 2rem;}
+  nav a { color: var(--text-light); text-decoration: none; font-weight: 500; transition: var(--transition); padding: 0.5rem 0; position: relative;}
+  nav a:hover { color: var(--secondary-color);}
+  nav a::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background-color: var(--secondary-color); transition: var(--transition);}
+  nav a:hover::after { width: 100%;}
+  .mobile-menu-btn { display: none; background: none; border: none; color: var(--text-light); font-size: 1.5rem; cursor: pointer;}
+  .hero { background: linear-gradient(135deg, var(--primary-color) 0%, #5a0f0f 100%); padding: 6rem 0; text-align: center;}
+  .hero h1 { color: var(--text-light); font-size: 3.2rem; margin-bottom: 1.5rem; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);}
+  .hero p { font-size: 1.2rem; max-width: 700px; margin: 0 auto 2rem; color: rgba(255, 255, 255, 0.9);}
+  .cta-button { display: inline-block; background-color: var(--primary-color); color: var(--text-light); padding: 0.9rem 2.2rem; border-radius: 4px; text-decoration: none; font-weight: 600; font-size: 1.1rem; transition: var(--transition); border: 2px solid var(--primary-color); margin: 0 10px;}
+  .cta-button:hover { background-color: transparent; color: var(--text-light); border-color: var(--secondary-color); transform: translateY(-3px);}
+  .cta-button.secondary { background-color: transparent; border-color: var(--secondary-color);}
+  .cta-button.secondary:hover { background-color: var(--secondary-color); color: var(--dark-color);}
+  section { padding: 5rem 0;}
+  .section-title { text-align: center; margin-bottom: 3.5rem; position: relative;}
+  .section-title h2 { font-size: 2.5rem; display: inline-block; padding-bottom: 15px;}
+  .section-title h2::after { content: ''; position: absolute; width: 80px; height: 4px; background-color: var(--primary-color); bottom: 0; left: 50%; transform: translateX(-50%);}
+  .feature-card { background-color: white; border-radius: 8px; overflow: hidden; box-shadow: var(--shadow); transition: var(--transition);}
+  .feature-card:hover { transform: translateY(-10px); box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);}
+  .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;}
+  .card-img { height: 200px; overflow: hidden;}
+  .card-img img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition);}
+  .feature-card:hover .card-img img { transform: scale(1.05);}
+  .card-content { padding: 1.8rem;}
+  .card-content h3 { margin-bottom: 1rem; color: var(--primary-color); font-size: 1.5rem;}
+  .ai-experience-section { background: linear-gradient(180deg, #1a0f0f 0%, #2d1818 100%); padding: 5rem 0; position: relative;}
+  .ai-experience-section::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));}
+  .ai-experience-container { max-width: 1200px; margin: 0 auto;}
+  .ai-experience-header { text-align: center; margin-bottom: 3rem;}
+  .ai-experience-header h2 { color: white; font-size: 3rem; margin-bottom: 1rem; background: linear-gradient(90deg, #D4AF37, #FFE082); -webkit-background-clip: text; background-clip: text; color: transparent; display: inline-block;}
+  .ai-experience-header p { font-size: 1.2rem; color: rgba(255, 255, 255, 0.9); max-width: 800px; margin: 0 auto; line-height: 1.7;}
+  .ai-experience-content { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; margin-bottom: 3rem;}
+  .ai-tool-description { background: rgba(255, 255, 255, 0.05); border-radius: 16px; padding: 2.5rem; border: 1px solid rgba(212, 175, 55, 0.2); backdrop-filter: blur(10px);}
+  .ai-tool-description h3 { color: var(--secondary-color); font-size: 1.8rem; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;}
+  .ai-tool-features { margin-top: 2rem;}
+  .ai-feature-item { display: flex; align-items: flex-start; gap: 15px; margin-bottom: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid rgba(255, 255, 255, 0.1);}
+  .ai-feature-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0;}
+  .ai-feature-item i { color: var(--secondary-color); font-size: 1.5rem; flex-shrink: 0; margin-top: 5px;}
+  .ai-frame-container { background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3); position: relative; border: 3px solid var(--secondary-color);}
+  .ai-frame { width: 100%; height: 600px; border: none; display: block;}
+  .frame-header { background: var(--primary-color); color: white; padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center;}
+  .frame-header h4 { color: white; margin: 0; font-size: 1.2rem; display: flex; align-items: center; gap: 10px;}
+  .frame-actions { display: flex; gap: 10px;}
+  .frame-action-btn { background: rgba(255, 255, 255, 0.2); color: white; border: none; border-radius: 4px; padding: 0.5rem 1rem; cursor: pointer; font-size: 0.9rem; display: flex; align-items: center; gap: 5px; transition: var(--transition);}
+  .frame-action-btn:hover { background: rgba(255, 255, 255, 0.3);}
+  .ai-tips { background: rgba(212, 175, 55, 0.1); border-radius: 12px; padding: 2rem; margin-top: 2rem; border-left: 4px solid var(--secondary-color);}
+  .ai-tips h4 { color: var(--secondary-color); margin-bottom: 1rem; display: flex; align-items: center; gap: 10px;}
+  .ai-tips ul { list-style: none;}
+  .ai-tips li { margin-bottom: 0.8rem; padding-left: 1.5rem; position: relative; color: rgba(255, 255, 255, 0.9);}
+  .ai-tips li::before { content: '✓'; position: absolute; left: 0; color: var(--secondary-color); font-weight: bold;}
+  .timeline::before { content: ''; position: absolute; left: 50%; transform: translateX(-50%); width: 4px; height: 100%; background-color: var(--primary-color);}
+  .timeline-item { margin-bottom: 3rem; position: relative; width: 50%; padding-right: 40px;}
+  .timeline-item:nth-child(even) { margin-left: auto; padding-right: 0; padding-left: 40px;}
+  .timeline-content { background-color: white; padding: 1.5rem; border-radius: 8px; box-shadow: var(--shadow); position: relative;}
+  .timeline-content::before { content: ''; position: absolute; top: 20px; width: 20px; height: 20px; background-color: var(--primary-color); border-radius: 50%;}
+  .timeline-item:nth-child(odd) .timeline-content::before { right: -50px;}
+  .timeline-item:nth-child(even) .timeline-content::before { left: -50px;}
+  .timeline-year { font-weight: 700; color: var(--primary-color); margin-bottom: 0.5rem; font-size: 1.2rem;}
+  .footer-content { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2rem; margin-bottom: 2rem;}
+  .footer-column { flex: 1; min-width: 250px;}
+  .footer-column h3 { color: var(--secondary-color); margin-bottom: 1.5rem; font-size: 1.3rem;}
+  .footer-links { list-style: none;}
+  .footer-links li { margin-bottom: 0.8rem;}
+  .footer-links a { color: rgba(255, 255, 255, 0.8); text-decoration: none; transition: var(--transition);}
+  .footer-links a:hover { color: var(--secondary-color); padding-left: 5px;}
+  .social-icons { display: flex; gap: 1rem; margin-top: 1.5rem;}
+  .social-icons a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; background-color: rgba(255, 255, 255, 0.1); border-radius: 50%; color: var(--text-light); transition: var(--transition);}
+  .social-icons a:hover { background-color: var(--secondary-color); color: var(--dark-color); transform: translateY(-3px);}
+  footer { background-color: var(--dark-color); padding: 4rem 0 2rem;}
+  .copyright { text-align: center; padding-top: 1.5rem; border-top: 1px solid rgba(255, 255, 255, 0.1); color: rgba(255, 255, 255, 0.7); font-size: 0.9rem;}
+  @media (max-width: 1024px) {
+    .ai-experience-content { grid-template-columns: 1fr;}
+    .ai-frame { height: 500px;}
+    .ai-experience-header h2 { font-size: 2.5rem;}
+    .timeline::before { left: 30px;}
+    .timeline-item { width: 100%; padding-left: 70px; padding-right: 0;}
+    .timeline-item:nth-child(even) { padding-left: 70px;}
+    .timeline-item:nth-child(odd) .timeline-content::before, .timeline-item:nth-child(even) .timeline-content::before { left: -40px;}
+  }
+  @media (max-width: 768px) {
+    .header-content { flex-wrap: wrap;}
+    nav { display: none; width: 100%; margin-top: 1rem;}
+    nav.active { display: block;}
+    nav ul { flex-direction: column; gap: 0;}
+    nav li { width: 100%; text-align: center; padding: 0.8rem 0; border-bottom: 1px solid rgba(255, 255, 255, 0.1);}
+    .mobile-menu-btn { display: block;}
+    .hero h1 { font-size: 2rem;}
+    .section-title h2 { font-size: 2rem;}
+    .ai-experience-header h2 { font-size: 2rem;}
+    .ai-frame { height: 400px;}
+    .frame { flex-direction: column; gap: 10px; align-items: flex-start;}
+    .frame-actions { width: 100%; justify-content: space-between;}
+    .cta-button { display: block; margin: 10px auto; width: 80%; max-width: 300px;}
+  }
+  @media (max-width: 480px) {
+    .ai-frame { height: 350px;}
+    .ai-tool-description { padding: 1.5rem;}
+  }
+  </style>
+</head>
+<body>
+  <!--   头部导航   -->
+  <header>
+    <div class="container header-content">
+      <div class="logo">
+        <i class="fas fa-theater-masks">
+        </i>
+        <div class="logo-text">
+          恩施傩戏
+        </div>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fas fa-bars">
+        </i>
+      </button>
+      <nav id="mainNav">
+        <ul>
+          <li>
+            <a href="#home">
+              首页
+            </a>
+          </li>
+          <li>
+            <a href="#about">
+              关于傩戏
+            </a>
+          </li>
+          <li>
+            <a href="#features">
+              数字传承
+            </a>
+          </li>
+          <li>
+            <a href="#ai-experience">
+              AI面具体验
+            </a>
+          </li>
+          <li>
+            <a href="#history">
+              发展历程
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!--   英雄区域   -->
+  <section class="hero" id="home">
+    <div class="container">
+      <h1>
+        中国戏剧活化石的数字新生
+      </h1>
+      <p>
+        恩施傩戏，作为国家级非物质文化遗产，正通过AI技术与交互设计，跨越时空与代际，向青少年展现其独特魅力。探索传统文化与现代科技的融合之道。
+      </p>
+      <a href="#ai-experience" class="cta-button">
+        体验AI面具创作
+      </a>
+      <a href="#about" class="cta-button secondary">
+        了解傩戏文化
+      </a>
+    </div>
+  </section>
+  <!--   关于傩戏   -->
+  <section id="about">
+    <div class="container">
+      <div class="section-title">
+        <h2>
+          恩施傩戏：中国戏剧活化石
+        </h2>
+      </div>
+      <div style="max-width: 800px; margin: 0 auto;">
+        <p style="margin-bottom: 1.5rem; font-size: 1.1rem; line-height: 1.8;">
+          恩施傩戏起源于远古的驱鬼逐疫祭祀仪式，融合了土家族、苗族等多民族文化元素，是研究中国戏剧起源与发展的"活化石"。其表演形式独特，面具造型夸张神秘，动作古朴粗犷，音乐原始浑厚，具有极高的历史、艺术和人类学价值。
+          <p style="margin-bottom: 1.5rem; font-size: 1.1rem; line-height: 1.8;">
+            2008年，恩施傩戏被列入第二批国家级非物质文化遗产名录。然而，随着社会快速发展，这一古老艺术正面临传承人稀缺、观众老龄化、文化影响力减弱等严峻挑战，急需创新传承方式。
+            <p style="font-size: 1.1rem; line-height: 1.8;">
+              本平台旨在通过AI图像处理、交互式网页设计等现代技术手段，重新诠释傩戏文化，降低青少年认知门槛，激发文化认同，为非遗的活态传承探索数字化路径。
+            </div>
+          </div>
+        </section>
+        <!--   数字传承特色   -->
+        <section id="features" style="background-color: #f8f5f0;">
+          <div class="container">
+            <div class="section-title">
+              <h2>
+                数字技术创新传承
+              </h2>
+            </div>
+            <div class="features-grid">
+              <div class="feature-card">
+                <div class="card-img">
+                  <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="AI技术">
+                </div>
+                <div class="card-content">
+                  <h3>
+                    <i class="fas fa-robot">
+                    </i>
+                    AI图像处理
+                  </h3>
+                  运用人工智能技术对傩戏面具、服饰、动作进行数字化提取、修复与风格迁移，让传统艺术元素焕发新生，适应现代审美。
+                </div>
+              </div>
+              <div class="feature-card">
+                <div class="card-img">
+                  <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="交互设计">
+                </div>
+                <div class="card-content">
+                  <h3>
+                    <i class="fas fa-laptop-code">
+                    </i>
+                    交互式网页设计
+                  </h3>
+                  通过游戏化、沉浸式交互体验，降低青少年接触门槛，让用户在参与中了解傩戏文化，培养文化认同与兴趣。
+                </div>
+              </div>
+              <div class="feature-card">
+                <div class="card-img">
+                  <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="文化传播">
+                </div>
+                <div class="card-content">
+                  <h3>
+                    <i class="fas fa-users">
+                    </i>
+                    青少年导向传播
+                  </h3>
+                  针对青少年认知特点与数字习惯，设计专属内容与互动形式，建立年轻一代与文化传承的情感连接。
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!--   =============== AI面具互动体验 - 重点突出部分 ===============   -->
+        <section class="ai-experience-section" id="ai-experience">
+          <div class="container ai-experience-container">
+            <div class="ai-experience-header">
+              <h2>
+                AI傩戏面具创意工坊
+              </h2>
+              体验前沿AI技术与传统傩戏艺术的完美融合，创作您独一无二的数字面具作品
+            </div>
+            <div class="ai-experience-content">
+              <div class="ai-tool-description">
+                <h3>
+                  <i class="fas fa-robot">
+                  </i>
+                  AI创作工具介绍
+                </h3>
+                我们集成了先进的AI图像生成技术，让您可以轻松创作具有传统傩戏特色的数字面具。无需专业绘画技能，通过简单的文字描述或模板选择，即可生成独特的艺术作品。
+                <div class="ai-tool-features">
+                  <div class="ai-feature-item">
+                    <i class="fas fa-magic">
+                    </i>
+                    <div>
+                      <h4 style="color: white; margin-bottom: 5px;">
+                        智能生成
+                      </h4>
+                      <p style="color: rgba(255,255,255,0.8);">
+                        输入文字描述，AI自动生成符合傩戏风格的面具设计
+                      </div>
+                    </div>
+                    <div class="ai-feature-item">
+                      <i class="fas fa-palette">
+                      </i>
+                      <div>
+                        <h4 style="color: white; margin-bottom: 5px;">
+                          风格迁移
+                        </h4>
+                        <p style="color: rgba(255,255,255,0.8);">
+                          将传统傩戏美学风格应用到您上传的图片中
+                        </div>
+                      </div>
+                      <div class="ai-feature-item">
+                        <i class="fas fa-sliders-h">
+                        </i>
+                        <div>
+                          <h4 style="color: white; margin-bottom: 5px;">
+                            参数调整
+                          </h4>
+                          <p style="color: rgba(255,255,255,0.8);">
+                            精细控制颜色、纹理、复杂度等艺术参数
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="ai-frame-container">
+                      <div class="frame-header">
+                        <h4>
+                          <i class="fas fa-cogs">
+                          </i>
+                          AI傩戏创意工坊
+                        </h4>
+                        <div class="frame-actions">
+                          <button class="frame-action-btn" onclick="refreshAIFrame()">
+                            <i class="fas fa-redo">
+                            </i>
+                            刷新
+                          </button>
+                          <button class="frame-action-btn" onclick="openAIFullscreen()">
+                            <i class="fas fa-expand">
+                            </i>
+                            全屏
+                          </button>
+                        </div>
+                      </div>
+                      <!--   您的小程序链接嵌入   -->
+                      <iframe src="https://aipower.yingdao.com/business-tool/share/smart-generate/2be7933f-b89f-4799-a1ab-c224265321e7" class="ai-frame" title="AI傩戏创意工坊" allow="camera; microphone; clipboard-write; fullscreen" id="aiExperienceFrame">
+                      </iframe>
+                    </div>
+                  </div>
+                  <div class="ai-tips">
+                    <h4>
+                      <i class="fas fa-lightbulb">
+                      </i>
+                      使用提示与技巧
+                    </h4>
+                    <ul>
+                      <li>
+                        <strong>
+                          最佳描述词示例
+                        </strong>
+                        ："威严的武将傩戏面具"、"神秘的神灵面具"、"传统戏曲风格"
+                      </li>
+                      <li>
+                        <strong>
+                          高级技巧
+                        </strong>
+                        ：结合多个关键词，如"红色战神面具，金色花纹，威严表情"
+                      </li>
+                      <li>
+                        <strong>
+                          风格迁移
+                        </strong>
+                        ：上传清晰的人脸或物体图片，体验傩戏风格转换
+                      </li>
+                      <li>
+                        <strong>
+                          保存作品
+                        </strong>
+                        ：生成后点击下载按钮保存高清图像，可用于学习或分享
+                      </li>
+                      <li>
+                        <strong>
+                          网络要求
+                        </strong>
+                        ：AI生成需要稳定网络，首次加载可能需要几秒钟
+                      </li>
+                      <li>
+                        <strong>
+                          浏览器支持
+                        </strong>
+                        ：建议使用Chrome、Edge或Safari最新版本获得最佳体验
+                      </li>
+                    </ul>
+                    <div style="margin-top: 1.5rem; display: flex; gap: 15px; flex-wrap: wrap;">
+                      <a href="https://aipower.yingdao.com/business-tool/share/smart-generate/2be7933f-b89f-4799-a1ab-c224265321e7" target="_blank" style="background: var(--primary-color); color: white; padding: 0.8rem 1.5rem; border-radius: 4px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;">
+                        <i class="fas fa-external-link-alt">
+                        </i>
+                        在新窗口中打开
+                      </a>
+                      <button onclick="showExamplePrompts()" style="background: transparent; border: 1px solid var(--secondary-color); color: var(--secondary-color); padding: 0.8rem 1.5rem; border-radius: 4px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px;">
+                        <i class="fas fa-list">
+                        </i>
+                        查看提示词示例
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <!--   发展历程   -->
+              <section id="history">
+                <div class="container">
+                  <div class="section-title">
+                    <h2>
+                      恩施傩戏发展历程
+                    </h2>
+                  </div>
+                  <div class="timeline">
+                    <div class="timeline-item">
+                      <div class="timeline-content">
+                        <div class="timeline-year">
+                          远古时期
+                        </div>
+                        傩戏起源于远古的驱鬼逐疫祭祀仪式，是原始宗教与巫术文化的产物，具有3000年以上历史。
+                      </div>
+                    </div>
+                    <div class="timeline-item">
+                      <div class="timeline-content">
+                        <div class="timeline-year">
+                          唐宋时期
+                        </div>
+                        傩仪逐渐戏剧化，出现了初步的角色分工和简单情节，与地方民俗活动深度融合。
+                      </div>
+                    </div>
+                    <div class="timeline-item">
+                      <div class="timeline-content">
+                        <div class="timeline-year">
+                          明清时期
+                        </div>
+                        恩施地区土家族、苗族文化与汉族傩戏融合，形成独具特色的恩施傩戏，表演形式趋于成熟。
+                      </div>
+                    </div>
+                    <div class="timeline-item">
+                      <div class="timeline-content">
+                        <div class="timeline-year">
+                          2008年
+                        </div>
+                        恩施傩戏被列入第二批国家级非物质文化遗产名录，获得国家层面的保护与认可。
+                      </div>
+                    </div>
+                    <div class="timeline-item">
+                      <div class="timeline-content">
+                        <div class="timeline-year">
+                          当今与未来
+                        </div>
+                        面临传承危机，同时迎来数字化机遇。通过AI与交互设计等现代技术，探索非遗活态传承新路径。
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+              <!--   页脚   -->
+              <footer id="contact">
+                <div class="container">
+                  <div class="footer-content">
+                    <div class="footer-column">
+                      <h3>
+                        恩施傩戏数字博物馆
+                      </h3>
+                      我们致力于通过数字技术创新，传承与弘扬恩施傩戏非物质文化遗产，特别关注青少年群体的文化传播与教育。
+                      <div class="social-icons">
+                        <a href="#">
+                          <i class="fab fa-weixin">
+                          </i>
+                        </a>
+                        <a href="#">
+                          <i class="fab fa-weibo">
+                          </i>
+                        </a>
+                        <a href="#">
+                          <i class="fab fa-tiktok">
+                          </i>
+                        </a>
+                        <a href="#">
+                          <i class="fab fa-youtube">
+                          </i>
+                        </a>
+                      </div>
+                    </div>
+                    <div class="footer-column">
+                      <h3>
+                        快速链接
+                      </h3>
+                      <ul class="footer-links">
+                        <li>
+                          <a href="#home">
+                            首页
+                          </a>
+                        </li>
+                        <li>
+                          <a href="#about">
+                            关于傩戏
+                          </a>
+                        </li>
+                        <li>
+                          <a href="#features">
+                            数字传承
+                          </a>
+                        </li>
+                        <li>
+                          <a href="#ai-experience">
+                            AI面具体验
+                          </a>
+                        </li>
+                        <li>
+                          <a href="#history">
+                            发展历程
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="copyright">
+                    © 2023 恩施傩戏数字传承项目. 本网站内容部分来源于网络，仅供学术研究使用。 国家级非物质文化遗产 · 中国戏剧活化石 · 数字化传承创新
+                  </div>
+                </div>
+              </footer>
+              <script>
+                document.addEventListener('DOMContentLoaded', function() {
+                  const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+                  const mainNav = document.getElementById('mainNav');
+                  
+                  if (mobileMenuBtn) {
+                    mobileMenuBtn.addEventListener('click', function() {
+                      mainNav.classList.toggle('active');
+                    });
+                  }
+                  
+                  const navLinks = document.querySelectorAll('nav a');
+                  navLinks.forEach(link => {
+                    link.addEventListener('click', function() {
+                      mainNav.classList.remove('active');
+                    });
+                  });
+                });
+                
+                function refreshAraFrame() {
+                  const frame = document.getElementById('aiExperienceFrame');
+                  if (frame) {
+                    frame.src = frame.src;
+                  }
+                }
+                
+                function openAraFullcreen() {
+                  const frame = document.getElementById('aiExperienceFrame');
+                  if (frame) {
+                    if (frame.requestFullscreen) {
+                      frame.requestFullscreen();
+                    } else if (frame.webkitRequestFullscreen) {
+                      frame.webkitRequestFullscreen();
+                    } else if (frame.msRequestFullscreen) {
+                      frame.msRequestFullscreen();
+                    }
+                  }
+                }
+                
+                function showExamplePrompts() {
+                  const prompts = [
+                    '威严的武将傩戏面具',
+                    '神秘的神灵面具',
+                    '传统戏曲风格',
+                    '红色战神面具，金色花纹，威严表情',
+                    '青面獠牙的鬼王面具，古朴风格',
+                    '慈眉善目的老生面具，传统工艺'
+                  ];
+                  
+                  const randomPrompt = prompts[Math.floor(Math.random() * prompts.length)];
+                  alert('示例提示词：\n\n' + randomPrompt + '\n\n您可以将这些提示词复制到AI工具中使用！');
+                }
+              </script>
+              </body>
+            </html>
